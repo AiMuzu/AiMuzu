@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/AiMuzu"><img src="https://img.shields.io/badge/GitHub-AiMuzu-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/aimuzakir/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-16a085?style=for-the-badge" alt="Focus: Cybersecurity">
   <img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
@@ -83,6 +84,7 @@ A Python and Scapy-based learning tool for authorized network traffic analysis a
 ## 📫 Connect
 
 - **GitHub:** [github.com/AiMuzu](https://github.com/AiMuzu)
+- **LinkedIn:** [linkedin.com/in/aimuzakir](https://www.linkedin.com/in/aimuzakir/)
 
 ---
 
